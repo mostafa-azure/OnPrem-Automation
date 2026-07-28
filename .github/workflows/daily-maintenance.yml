@@ -1,1 +1,17 @@
-# Daily Maintenance & Accounts Cleanup Workflow
+name: Daily Server Maintenance
+
+on:
+  workflow_dispatch:
+
+jobs:
+  server-maintenance:
+    runs-on: self-hosted
+    
+    steps:
+    - name: Checkout Repository Code
+      uses: actions/checkout@v4
+
+    - name: Run PowerShell Script
+      shell: powershell
+      run: |
+        & "./Scripts/Infrastructure/Check-DiskSpaceAlert.ps1"
