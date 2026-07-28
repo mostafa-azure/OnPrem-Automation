@@ -1,3 +1,5 @@
-Name,Username,Password,OU
-Ahmed Ali,ahmed.ali,P@ssword2026!,"OU=IT,DC=test,DC=local"
-Sara Hassan,sara.hassan,P@ssword2026!,"OU=HR,DC=test,DC=local"
+Name,Username,OU
+Sara Hassan,sara.hassan,"OU=HR_Users,OU=Production-users,OU=TEST_HQ,DC=test,DC=local"
+Mohamed Khaled,mohamed.khaled,"OU=SALES_Users,OU=Production-users,OU=TEST_HQ,DC=test,DC=local"
+Fatma Omar,fatma.omar,"OU=IT_Users,OU=IT_Department,OU=TEST_HQ,DC=test,DC=local"
+Mahmoud Youssef,mahmoud.youssef,"OU=IT_Users,OU=IT_Department,OU=TEST_HQ,DC=test,DC=local"
