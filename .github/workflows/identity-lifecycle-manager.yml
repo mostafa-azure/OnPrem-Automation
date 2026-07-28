@@ -1,1 +1,20 @@
-# Identity Lifecycle Manager (Manual Dispatch)
+name: Identity Lifecycle Management
+
+on:
+  workflow_dispatch: # للتشغيل اليدوي من جيت هاب
+  push:
+    paths:
+      - 'Scripts/ActiveDirectory/users-list.csv' # يشتغل تلقائياً لو عدلت ملف الموظفين
+
+jobs:
+  manage-identities:
+    runs-on: self-hosted # عشان يتنفذ على السيرفر المحلي بتاعك اللي عليه الـ AD
+    
+    steps:
+      - name: Checkout Repository Code
+        uses: actions/checkout@v4
+
+      - name: Execute AD User Creation Script
+        shell: powershell
+        run: |
+          ./Scripts/ActiveDirectory/Create-UsersFromCSV.ps1
