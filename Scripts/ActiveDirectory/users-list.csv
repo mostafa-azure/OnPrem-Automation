@@ -1,1 +1,3 @@
-Firstname,Lastname,Username,Department
+Name,Username,Password,OU
+Ahmed Ali,ahmed.ali,P@ssword2026!,"OU=IT,DC=test,DC=local"
+Sara Hassan,sara.hassan,P@ssword2026!,"OU=HR,DC=test,DC=local"
